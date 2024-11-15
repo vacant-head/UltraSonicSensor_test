@@ -5,8 +5,27 @@ unsigned long interval = 0;
 unsigned long preinterval = 0;
 int ccount = 0;
 
+#define front_trig_pin 2
+#define front_echo_pin 4
+#define back_echo_pin 16
+#define back_echo_pin 17
+#define left_echo_pin 18
+#define left_echo_pin 19
+#define right_echo_pin 21
+#define right_echo_pin 22
+#define frontleft_echo_pin 23
+#define frontleft_echo_pin 13
+#define frontright_echo_pin 14
+#define frontright_echo_pin 27
+#define backleft_echo_pin 26
+#define backleft_echo_pin 25
+#define backright_echo_pin 33
+#define backright_echo_pin 32
+
 #define trig_pin 26
 #define echo_pin 27
+
+
 float Distance = 0.f;
 
 float getDistance(int trig, int echo)
