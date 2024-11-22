@@ -5,26 +5,15 @@ unsigned long interval = 0;
 unsigned long preinterval = 0;
 int ccount = 0;
 
-#define front_trig_pin 2
-#define front_echo_pin 4
-#define back_echo_pin 16
-#define back_echo_pin 17
-#define left_echo_pin 18
-#define left_echo_pin 19
-#define right_echo_pin 21
-#define right_echo_pin 22
-#define frontleft_echo_pin 23
-#define frontleft_echo_pin 13
-#define frontright_echo_pin 14
-#define frontright_echo_pin 27
-#define backleft_echo_pin 26
-#define backleft_echo_pin 25
-#define backright_echo_pin 33
-#define backright_echo_pin 32
-
-#define trig_pin 26
-#define echo_pin 27
-
+#define trig_pin 13
+#define echo1_pin 12
+#define echo2_pin 14
+#define echo3_pin 27
+#define echo4_pin 26
+#define echo5_pin 25
+#define echo6_pin 33
+#define echo7_pin 32
+#define echo8_pin 35
 
 float Distance = 0.f;
 
@@ -58,12 +47,12 @@ void setup()
 {
   Serial.begin(115200);
   pinMode(trig_pin, OUTPUT); // Sets the trigPin as an Output. 将 TrigPin 设置为输出
-  pinMode(echo_pin, INPUT);  // Sets the echoPin as an Input. 将 echoPin 设置为输入
+  pinMode(echo1_pin, INPUT);  // Sets the echoPin as an Input. 将 echoPin 设置为输入
 }
 
 void loop()
 {
-  Distance = getDistance(trig_pin, echo_pin);
+  Distance = getDistance(trig_pin, echo1_pin);
   
   Serial.printf("%f:%d\n", Distance,preinterval);
 
