@@ -126,34 +126,59 @@ void loop()
     {
       distance4 = dist;
     }
+    sensor_num++;
+    break;
+  case 5:
+    dist = getDistance(echo5_pin);
+    if (timeout_flg)
+    {
+      timeout_flg = false;
+    }
+    else
+    {
+      distance5 = dist;
+    }
+    sensor_num++;
+    break;
+  case 6:
+    dist = getDistance(echo6_pin);
+    if (timeout_flg)
+    {
+      timeout_flg = false;
+    }
+    else
+    {
+      distance6 = dist;
+    }
+    sensor_num++;
+    break;
+  case 7:
+    dist = getDistance(echo7_pin);
+    if (timeout_flg)
+    {
+      timeout_flg = false;
+    }
+    else
+    {
+      distance7 = dist;
+    }
+    sensor_num++;
+    break;
+  case 8:
+    dist = getDistance(echo8_pin);
+    if (timeout_flg)
+    {
+      timeout_flg = false;
+    }
+    else
+    {
+      distance8 = dist;
+    }
     sensor_num = 1;
     break;
   }
-  // switch (sensor_num)
-  // {
-  // case 1:
-  //   dist = getDistance(echo1_pin);
-  //   distance1 = dist;
-  //   sensor_num++;
-  //   break;
-  // case 2:
-  //   dist = getDistance(echo2_pin);
-  //   distance2 = dist;
-  //   sensor_num++;
-  //   break;
-  // case 3:
-  //   dist = getDistance(echo3_pin);
-  //   distance3 = dist;
-  //   sensor_num++;
-  //   break;
-  // case 4:
-  //   dist = getDistance(echo4_pin);
-  //   distance4 = dist;
-  //   sensor_num = 1;
-  //   break;
-  // }
 
-  Serial.printf("%f:%f:%f:%f\n", distance1, distance2, distance3,distance4);
+  Serial.printf("%d:%d:%d:%d:%d:%d:%d:%d\n", (int)distance1, (int)distance2, (int)distance3, (int)distance4, (int)distance5, (int)distance6, (int)distance7, (int)distance8);
 
   // interval = preinterval + CONTROL_PERIOD;
   // while (interval > micros())
